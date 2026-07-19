@@ -1,0 +1,27 @@
+<container flexDirection="column" alignItems="center" gap="10" padding="20" backgroundColor="rgba(0,8,20,0.95)" borderRadius="16" borderColor="#00ccff" borderWidth="2" width="440" height="480">
+  <text fontSize="24" color="#00ffff" fontWeight="bold">HOW TO PLAY</text>
+  <container height="6"></container>
+  <container flexDirection="column" gap="6" width="380" padding="8">
+    <text fontSize="14" color="#88bbdd">Each cell in the grid is a light</text>
+    <text fontSize="14" color="#88bbdd">that is either ON or OFF.</text>
+    <container height="4"></container>
+    <text fontSize="14" color="#00ffcc" fontWeight="bold">Goal:</text>
+    <text fontSize="14" color="#88bbdd">Turn ALL lights OFF to</text>
+    <text fontSize="14" color="#88bbdd">complete the puzzle.</text>
+    <container height="4"></container>
+    <text fontSize="14" color="#00ffcc" fontWeight="bold">Mechanic:</text>
+    <text fontSize="14" color="#88bbdd">Pressing a cell toggles it</text>
+    <text fontSize="14" color="#88bbdd">AND its 4 neighbors (up,</text>
+    <text fontSize="14" color="#88bbdd">down, left, right).</text>
+    <container height="4"></container>
+    <text fontSize="14" color="#00ffcc" fontWeight="bold">Controls:</text>
+    <text fontSize="14" color="#88bbdd">VR: Point and pull trigger</text>
+    <text fontSize="14" color="#88bbdd">Browser: Click cells or use</text>
+    <text fontSize="14" color="#88bbdd">Arrow Keys + Space</text>
+    <text fontSize="14" color="#88bbdd">ESC to pause</text>
+  </container>
+  <container height="4"></container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="200" height="38" justifyContent="center" alignItems="center" name="btn-tut-back">
+    <text fontSize="15" color="#00ccdd">BACK</text>
+  </container>
+</container>

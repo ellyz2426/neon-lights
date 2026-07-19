@@ -1,0 +1,75 @@
+
+> neon-lights@1.0.0 dev:runtime
+> vite
+
+🚀 Generating initial UIKitML files for dev server...
+👁️  UIKitML file watcher started - monitoring for changes...
+
+  VITE v7.3.6  ready in 1713 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://198.19.0.2:5173/
+🖥️  IWSDK: Using SwiftShader (software rendering) — no GPU detected
+7:14:49 PM [vite] (client) page reload src/index.ts
+7:15:01 PM [vite] (client) page reload src/systems.ts
+7:15:10 PM [vite] (client) page reload src/systems.ts
+7:15:17 PM [vite] (client) page reload src/index.ts
+[browser] [PanelUISystem] Error loading panel for entity 12: TypeError: Failed to fetch
+    at PanelUISystem.loadPanel (http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44853:30)
+    at http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44820:12
+    at QueryManager.updateEntity (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:1207:11)
+    at Entity.addComponent (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:250:25)
+    at main (http://localhost:5173/src/index.ts?t=1784488510260:57:12)
+[browser] [PanelUISystem] Error loading panel for entity 17: TypeError: Failed to fetch
+    at PanelUISystem.loadPanel (http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44853:30)
+    at http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44820:12
+    at QueryManager.updateEntity (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:1207:11)
+    at Entity.addComponent (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:250:25)
+    at main (http://localhost:5173/src/index.ts?t=1784488510260:57:12)
+[browser] [PanelUISystem] Error loading panel for entity 13: TypeError: Failed to fetch
+    at PanelUISystem.loadPanel (http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44853:30)
+    at http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44820:12
+    at QueryManager.updateEntity (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:1207:11)
+    at Entity.addComponent (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:250:25)
+    at main (http://localhost:5173/src/index.ts?t=1784488510260:57:12)
+[browser] [PanelUISystem] Error loading panel for entity 15: TypeError: Failed to fetch
+    at PanelUISystem.loadPanel (http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44853:30)
+    at http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44820:12
+    at QueryManager.updateEntity (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:1207:11)
+    at Entity.addComponent (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:250:25)
+    at main (http://localhost:5173/src/index.ts?t=1784488510260:57:12)
+[browser] [PanelUISystem] Error loading panel for entity 11: TypeError: Failed to fetch
+[browser] [PanelUISystem] Error loading panel for entity 14: TypeError: Failed to fetch
+    at PanelUISystem.loadPanel (http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44853:30)
+    at http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44820:12
+    at QueryManager.updateEntity (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:1207:11)
+    at Entity.addComponent (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:250:25)
+    at main (http://localhost:5173/src/index.ts?t=1784488510260:57:12)
+[browser] [PanelUISystem] Error loading panel for entity 16: TypeError: Failed to fetch
+    at PanelUISystem.loadPanel (http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44853:30)
+    at http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44820:12
+    at QueryManager.updateEntity (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:1207:11)
+    at Entity.addComponent (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:250:25)
+    at main (http://localhost:5173/src/index.ts?t=1784488510260:57:12)
+[browser] [PanelUISystem] Error loading panel for entity 18: TypeError: Failed to fetch
+    at PanelUISystem.loadPanel (http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44853:30)
+    at http://localhost:5173/node_modules/.vite/deps/chunk-VL46XR5Q.js?v=d8fe9a56:44820:12
+    at QueryManager.updateEntity (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:1207:11)
+    at Entity.addComponent (http://localhost:5173/node_modules/.vite/deps/chunk-TTD5HGSZ.js?v=d8fe9a56:250:25)
+    at main (http://localhost:5173/src/index.ts?t=1784488510260:57:12)
+
+🥽 IWSDK Dev Summary (Development):
+  - Device: metaQuest3
+  - Runtime injected: 1120.1KB
+  - Activation mode: localhost
+  - AI: agent mode (WebSocket at /__iwer_mcp)
+  - Note: Runtime only activates on localhost/local networks
+
+
+🥽 IWSDK Dev Summary (Development):
+  - Device: metaQuest3
+  - Runtime injected: 1120.1KB
+  - Activation mode: localhost
+  - AI: agent mode (WebSocket at /__iwer_mcp)
+  - Note: Runtime only activates on localhost/local networks
+

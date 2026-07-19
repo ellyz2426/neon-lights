@@ -1,0 +1,31 @@
+<container flexDirection="column" alignItems="center" gap="6" padding="16" backgroundColor="rgba(0,8,20,0.95)" borderRadius="16" borderColor="#00ccff" borderWidth="2" width="480" height="680">
+  <text fontSize="22" color="#00ffff" fontWeight="bold">ACHIEVEMENTS</text>
+  <text fontSize="13" color="#5599bb" name="ach-progress">0 / 20 Unlocked</text>
+  <container height="4"></container>
+  <container flexDirection="column" gap="4" width="420">
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a01"><text fontSize="12" color="#334455" name="a01-icon">[ ]</text><text fontSize="12" color="#557788" name="a01-text">First Light</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a02"><text fontSize="12" color="#334455" name="a02-icon">[ ]</text><text fontSize="12" color="#557788" name="a02-text">Speed Demon</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a03"><text fontSize="12" color="#334455" name="a03-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a03-text">Perfectionist</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a04"><text fontSize="12" color="#334455" name="a04-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a04-text">Grid Master 3x3</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a05"><text fontSize="12" color="#334455" name="a05-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a05-text">Grid Master 4x4</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a06"><text fontSize="12" color="#334455" name="a06-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a06-text">Grid Master 5x5</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a07"><text fontSize="12" color="#334455" name="a07-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a07-text">Grid Master 6x6</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a08"><text fontSize="12" color="#334455" name="a08-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a08-text">Zen Master</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a09"><text fontSize="12" color="#334455" name="a09-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a09-text">Speed Runner</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a10"><text fontSize="12" color="#334455" name="a10-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a10-text">Century</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a11"><text fontSize="12" color="#334455" name="a11-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a11-text">Thousand</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a12"><text fontSize="12" color="#334455" name="a12-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a12-text">Puzzle Pro</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a13"><text fontSize="12" color="#334455" name="a13-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a13-text">Puzzle Legend</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a14"><text fontSize="12" color="#334455" name="a14-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a14-text">Three Stars</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a15"><text fontSize="12" color="#334455" name="a15-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a15-text">Star Collector</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a16"><text fontSize="12" color="#334455" name="a16-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a16-text">Efficient</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a17"><text fontSize="12" color="#334455" name="a17-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a17-text">Lightning</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a18"><text fontSize="12" color="#334455" name="a18-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a18-text">Marathon</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a19"><text fontSize="12" color="#334455" name="a19-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a19-text">Blackout</text></container>
+    <container flexDirection="row" gap="8" alignItems="center" padding="4" name="a20"><text fontSize="12" color="#334455" name="a20-icon">[ ]</text><text fontSize="12" color="#5577aa" name="a20-text">Illuminated</text></container>
+  </container>
+  <container height="4"></container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="200" height="36" justifyContent="center" alignItems="center" name="btn-ach-back">
+    <text fontSize="15" color="#00ccdd">BACK</text>
+  </container>
+</container>

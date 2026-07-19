@@ -1,0 +1,13 @@
+<container flexDirection="column" alignItems="center" justifyContent="center" gap="14" padding="20" backgroundColor="rgba(0,8,20,0.95)" borderRadius="16" borderColor="#ffaa00" borderWidth="2" width="360" height="300">
+  <text fontSize="28" color="#ffaa00" fontWeight="bold">PAUSED</text>
+  <container height="8"></container>
+  <container backgroundColor="rgba(255,170,0,0.15)" borderColor="#ffaa00" borderWidth="1" borderRadius="8" padding="10" width="220" height="42" justifyContent="center" alignItems="center" name="btn-resume">
+    <text fontSize="17" color="#ffcc44" fontWeight="bold">RESUME</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="220" height="38" justifyContent="center" alignItems="center" name="btn-p-restart">
+    <text fontSize="15" color="#00ccdd">RESTART</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="220" height="38" justifyContent="center" alignItems="center" name="btn-p-menu">
+    <text fontSize="15" color="#00ccdd">MAIN MENU</text>
+  </container>
+</container>

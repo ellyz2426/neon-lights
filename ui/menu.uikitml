@@ -1,0 +1,35 @@
+<container flexDirection="column" alignItems="center" justifyContent="center" gap="10" padding="20" backgroundColor="rgba(0,8,20,0.95)" borderRadius="16" borderColor="#00ccff" borderWidth="2" width="480" height="680">
+  <text fontSize="34" color="#00ffff" fontWeight="bold" name="title">NEON LIGHTS</text>
+  <text fontSize="15" color="#5599aa">Lights Out Puzzle</text>
+  <container height="8"></container>
+  <container flexDirection="row" gap="8" alignItems="center">
+    <text fontSize="14" color="#5599bb">Mode:</text>
+    <text fontSize="15" color="#00ffcc" fontWeight="bold" name="mode-display">Classic</text>
+  </container>
+  <container flexDirection="row" gap="8" alignItems="center">
+    <text fontSize="14" color="#5599bb">Grid:</text>
+    <text fontSize="15" color="#00ffcc" fontWeight="bold" name="grid-display">5 x 5</text>
+  </container>
+  <container height="6"></container>
+  <container backgroundColor="rgba(0,200,255,0.15)" borderColor="#00ccff" borderWidth="1" borderRadius="8" padding="10" width="260" height="42" justifyContent="center" alignItems="center" name="btn-start">
+    <text fontSize="17" color="#00eeff" fontWeight="bold">START</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="260" height="38" justifyContent="center" alignItems="center" name="btn-mode">
+    <text fontSize="15" color="#00ccdd">CHANGE MODE</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="260" height="38" justifyContent="center" alignItems="center" name="btn-grid">
+    <text fontSize="15" color="#00ccdd">GRID SIZE</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="260" height="38" justifyContent="center" alignItems="center" name="btn-levels">
+    <text fontSize="15" color="#00ccdd">SELECT LEVEL</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="260" height="38" justifyContent="center" alignItems="center" name="btn-achievements">
+    <text fontSize="15" color="#00ccdd">ACHIEVEMENTS</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="260" height="38" justifyContent="center" alignItems="center" name="btn-settings">
+    <text fontSize="15" color="#00ccdd">SETTINGS</text>
+  </container>
+  <container backgroundColor="rgba(0,200,255,0.1)" borderColor="#006688" borderWidth="1" borderRadius="8" padding="8" width="260" height="38" justifyContent="center" alignItems="center" name="btn-tutorial">
+    <text fontSize="15" color="#00ccdd">HOW TO PLAY</text>
+  </container>
+</container>
