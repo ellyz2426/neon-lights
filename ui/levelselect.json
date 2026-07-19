@@ -1,0 +1,963 @@
+{
+  "element": {
+    "sourceTag": "container",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "SELECT LEVEL"
+        ],
+        "properties": {
+          "fontsize": "24",
+          "color": "#00ffff",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Grid: 5 x 5 -- Classic"
+        ],
+        "properties": {
+          "fontsize": "14",
+          "color": "#5599bb",
+          "name": "ls-size"
+        },
+        "dataUid": "uid-3"
+      },
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [],
+        "properties": {
+          "height": "4"
+        },
+        "dataUid": "uid-4"
+      },
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "1"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv1-num"
+                },
+                "dataUid": "uid-7"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv1-stars"
+                },
+                "dataUid": "uid-8"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv1"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "2"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv2-num"
+                },
+                "dataUid": "uid-10"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv2-stars"
+                },
+                "dataUid": "uid-11"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv2"
+            },
+            "dataUid": "uid-9"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "3"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv3-num"
+                },
+                "dataUid": "uid-13"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv3-stars"
+                },
+                "dataUid": "uid-14"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv3"
+            },
+            "dataUid": "uid-12"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "4"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv4-num"
+                },
+                "dataUid": "uid-16"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv4-stars"
+                },
+                "dataUid": "uid-17"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv4"
+            },
+            "dataUid": "uid-15"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "5"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv5-num"
+                },
+                "dataUid": "uid-19"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv5-stars"
+                },
+                "dataUid": "uid-20"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv5"
+            },
+            "dataUid": "uid-18"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "6"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv6-num"
+                },
+                "dataUid": "uid-22"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv6-stars"
+                },
+                "dataUid": "uid-23"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv6"
+            },
+            "dataUid": "uid-21"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "7"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv7-num"
+                },
+                "dataUid": "uid-25"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv7-stars"
+                },
+                "dataUid": "uid-26"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv7"
+            },
+            "dataUid": "uid-24"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "8"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv8-num"
+                },
+                "dataUid": "uid-28"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv8-stars"
+                },
+                "dataUid": "uid-29"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv8"
+            },
+            "dataUid": "uid-27"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "9"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv9-num"
+                },
+                "dataUid": "uid-31"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv9-stars"
+                },
+                "dataUid": "uid-32"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv9"
+            },
+            "dataUid": "uid-30"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "10"
+                ],
+                "properties": {
+                  "fontsize": "16",
+                  "color": "#00eeff",
+                  "fontweight": "bold",
+                  "name": "lv10-num"
+                },
+                "dataUid": "uid-34"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "---"
+                ],
+                "properties": {
+                  "fontsize": "11",
+                  "color": "#5599bb",
+                  "name": "lv10-stars"
+                },
+                "dataUid": "uid-35"
+              }
+            ],
+            "properties": {
+              "backgroundcolor": "rgba(0,200,255,0.12)",
+              "bordercolor": "#00aacc",
+              "borderwidth": "1",
+              "borderradius": "8",
+              "width": "72",
+              "height": "64",
+              "justifycontent": "center",
+              "alignitems": "center",
+              "flexdirection": "column",
+              "gap": "2",
+              "name": "lv10"
+            },
+            "dataUid": "uid-33"
+          }
+        ],
+        "properties": {
+          "flexdirection": "row",
+          "flexwrap": "wrap",
+          "gap": "8",
+          "justifycontent": "center",
+          "width": "400"
+        },
+        "dataUid": "uid-5"
+      },
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [],
+        "properties": {
+          "height": "4"
+        },
+        "dataUid": "uid-36"
+      },
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "BACK"
+            ],
+            "properties": {
+              "fontsize": "15",
+              "color": "#00ccdd"
+            },
+            "dataUid": "uid-38"
+          }
+        ],
+        "properties": {
+          "backgroundcolor": "rgba(0,200,255,0.1)",
+          "bordercolor": "#006688",
+          "borderwidth": "1",
+          "borderradius": "8",
+          "padding": "8",
+          "width": "200",
+          "height": "38",
+          "justifycontent": "center",
+          "alignitems": "center",
+          "name": "btn-ls-back"
+        },
+        "dataUid": "uid-37"
+      }
+    ],
+    "properties": {
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "10",
+      "padding": "20",
+      "backgroundcolor": "rgba(0,8,20,0.95)",
+      "borderradius": "16",
+      "bordercolor": "#00ccff",
+      "borderwidth": "2",
+      "width": "480",
+      "height": "560"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 50,
+        "column": 12
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 75
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 2,
+        "column": 82
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 36
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 2
+      },
+      "end": {
+        "line": 45,
+        "column": 14
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 4
+      },
+      "end": {
+        "line": 8,
+        "column": 16
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 6
+      },
+      "end": {
+        "line": 6,
+        "column": 83
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 6
+      },
+      "end": {
+        "line": 7,
+        "column": 69
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 9,
+        "column": 4
+      },
+      "end": {
+        "line": 12,
+        "column": 16
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 10,
+        "column": 6
+      },
+      "end": {
+        "line": 10,
+        "column": 83
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 11,
+        "column": 6
+      },
+      "end": {
+        "line": 11,
+        "column": 69
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 13,
+        "column": 4
+      },
+      "end": {
+        "line": 16,
+        "column": 16
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 14,
+        "column": 6
+      },
+      "end": {
+        "line": 14,
+        "column": 83
+      }
+    },
+    "uid-14": {
+      "start": {
+        "line": 15,
+        "column": 6
+      },
+      "end": {
+        "line": 15,
+        "column": 69
+      }
+    },
+    "uid-15": {
+      "start": {
+        "line": 17,
+        "column": 4
+      },
+      "end": {
+        "line": 20,
+        "column": 16
+      }
+    },
+    "uid-16": {
+      "start": {
+        "line": 18,
+        "column": 6
+      },
+      "end": {
+        "line": 18,
+        "column": 83
+      }
+    },
+    "uid-17": {
+      "start": {
+        "line": 19,
+        "column": 6
+      },
+      "end": {
+        "line": 19,
+        "column": 69
+      }
+    },
+    "uid-18": {
+      "start": {
+        "line": 21,
+        "column": 4
+      },
+      "end": {
+        "line": 24,
+        "column": 16
+      }
+    },
+    "uid-19": {
+      "start": {
+        "line": 22,
+        "column": 6
+      },
+      "end": {
+        "line": 22,
+        "column": 83
+      }
+    },
+    "uid-20": {
+      "start": {
+        "line": 23,
+        "column": 6
+      },
+      "end": {
+        "line": 23,
+        "column": 69
+      }
+    },
+    "uid-21": {
+      "start": {
+        "line": 25,
+        "column": 4
+      },
+      "end": {
+        "line": 28,
+        "column": 16
+      }
+    },
+    "uid-22": {
+      "start": {
+        "line": 26,
+        "column": 6
+      },
+      "end": {
+        "line": 26,
+        "column": 83
+      }
+    },
+    "uid-23": {
+      "start": {
+        "line": 27,
+        "column": 6
+      },
+      "end": {
+        "line": 27,
+        "column": 69
+      }
+    },
+    "uid-24": {
+      "start": {
+        "line": 29,
+        "column": 4
+      },
+      "end": {
+        "line": 32,
+        "column": 16
+      }
+    },
+    "uid-25": {
+      "start": {
+        "line": 30,
+        "column": 6
+      },
+      "end": {
+        "line": 30,
+        "column": 83
+      }
+    },
+    "uid-26": {
+      "start": {
+        "line": 31,
+        "column": 6
+      },
+      "end": {
+        "line": 31,
+        "column": 69
+      }
+    },
+    "uid-27": {
+      "start": {
+        "line": 33,
+        "column": 4
+      },
+      "end": {
+        "line": 36,
+        "column": 16
+      }
+    },
+    "uid-28": {
+      "start": {
+        "line": 34,
+        "column": 6
+      },
+      "end": {
+        "line": 34,
+        "column": 83
+      }
+    },
+    "uid-29": {
+      "start": {
+        "line": 35,
+        "column": 6
+      },
+      "end": {
+        "line": 35,
+        "column": 69
+      }
+    },
+    "uid-30": {
+      "start": {
+        "line": 37,
+        "column": 4
+      },
+      "end": {
+        "line": 40,
+        "column": 16
+      }
+    },
+    "uid-31": {
+      "start": {
+        "line": 38,
+        "column": 6
+      },
+      "end": {
+        "line": 38,
+        "column": 83
+      }
+    },
+    "uid-32": {
+      "start": {
+        "line": 39,
+        "column": 6
+      },
+      "end": {
+        "line": 39,
+        "column": 69
+      }
+    },
+    "uid-33": {
+      "start": {
+        "line": 41,
+        "column": 4
+      },
+      "end": {
+        "line": 44,
+        "column": 16
+      }
+    },
+    "uid-34": {
+      "start": {
+        "line": 42,
+        "column": 6
+      },
+      "end": {
+        "line": 42,
+        "column": 85
+      }
+    },
+    "uid-35": {
+      "start": {
+        "line": 43,
+        "column": 6
+      },
+      "end": {
+        "line": 43,
+        "column": 70
+      }
+    },
+    "uid-36": {
+      "start": {
+        "line": 46,
+        "column": 2
+      },
+      "end": {
+        "line": 46,
+        "column": 36
+      }
+    },
+    "uid-37": {
+      "start": {
+        "line": 47,
+        "column": 2
+      },
+      "end": {
+        "line": 49,
+        "column": 14
+      }
+    },
+    "uid-38": {
+      "start": {
+        "line": 48,
+        "column": 4
+      },
+      "end": {
+        "line": 48,
+        "column": 51
+      }
+    }
+  }
+}
